@@ -2,7 +2,7 @@ This guides you through the installation of npmGrafStats.
 
 A complete installation is available with the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
 
-This instruction presumes that your working directory is /home/docker
+This instruction presumes that your working directory is `/home/docker`
 
 ## pre setup
 See the [requirements page](https://github.com/smilebasti/npmGrafStats/wiki/Requirements) for what you will need!
