@@ -3,7 +3,7 @@
 This project analyzes the logs of the Nginx Proxy Manager and exports it to InfluxDB to be used in a Grafana Dashboard.
 
 ### Installation
-1. Requirements
+1. [Requirements](https://github.com/smilebasti/npmGrafStats/wiki/Requirements)
 2. npmGrafStats
 
 Installation of 
