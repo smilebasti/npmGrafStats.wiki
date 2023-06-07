@@ -16,11 +16,11 @@ docker run --name npmgraf -it -d
 -v /home/docker/nginx-proxy-manager/data/logs:/logs \
 -v /home/docker/geolite:/geolite \
 -v /home/docker/monitoringips.txt:/monitoringips.txt \ # optional only mount if preexists and a wanted feature
--e HOME_IPS=<replace with external IP> \
 -e INFLUX_HOST=<replace>:8086 \  # use host IP
 -e INFLUX_BUCKET=npmgrafstats \
 -e INFLUX_ORG=npmgrafstats \
 -e INFLUX_TOKEN=<replace> \
+-e HOME_IPS=<replace with external IP> \
 -e REDIRECTION_LOGS=<set> # set to TRUE or FALSE or ONLY
 smilebasti/npmgrafstats
 ```
