@@ -25,3 +25,5 @@ services:
 ```
 
 A complete installation example is available with the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
+
+For original installation instructions see: [https://dev.maxmind.com/geoip/updating-databases](https://dev.maxmind.com/geoip/updating-databases)
