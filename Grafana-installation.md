@@ -17,3 +17,6 @@ services:
 ## Create a new Data source
 1. In settings create a new data source to connect to the InfluxDB bucket npmgrafstats. Select InfluxDB/flux. You need a read API token in InfluxDB to use it.
 2. Import or upload a Dashboard. You can from Grafana using the ID `18826`. You can also upload it manually using the `NPM Map Dashboard.json` file. Select the beforehand created data source to be used.
+
+
+For original installation instructions see: [https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/](https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/)
