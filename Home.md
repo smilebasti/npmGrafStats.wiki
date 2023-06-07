@@ -4,11 +4,11 @@ This project analyzes the logs of the Nginx Proxy Manager and exports it to Infl
 
 ### Installation
 1. [Requirements](https://github.com/smilebasti/npmGrafStats/wiki/Requirements)
-2. npmGrafStats
+2. [npmGrafStats](https://github.com/smilebasti/npmGrafStats/wiki/Installation)
 
 Installation of 
-* InfluxDBv2
-* Grafana
+* [InfluxDBv2](https://github.com/smilebasti/npmGrafStats/wiki/InfluxDBv2-installation)
+* [Grafana](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation)
 * [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) from Maxmind.com
 * Nginx Proxy Manager
 
