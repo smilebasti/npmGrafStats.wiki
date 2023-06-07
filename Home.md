@@ -9,7 +9,19 @@ This project analyzes the logs of the Nginx Proxy Manager and exports it to Infl
 Installation of 
 * InfluxDBv2
 * Grafana
-* GeoIPupdate
+* [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) from Maxmind.com
+
+version: '3'
+services:
+  geoipupdate:
+    image: maxmindinc/geoipupdate
+    environment:
+      - GEOIPUPDATE_ACCOUNT_ID=<replace>
+      - GEOIPUPDATE_LICENSE_KEY=<replace>
+      - GEOIPUPDATE_EDITION_IDS=GeoLite2-City
+      - GEOIPUPDATE_FREQUENCY=24
+    volumes:
+      - /home/docker/geolite:/usr/share/GeoIP
 * Nginx Proxy Manager
 
 A complete installation is available in the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file (inclusive Portainer)
