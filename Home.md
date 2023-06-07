@@ -1,5 +1,4 @@
-# NginxProxyManager Grafana Statistics.
-## Welcome to the npmGrafStats wiki!
+# Welcome to the npmGrafStats wiki!
 
 This project analyzes the logs of the Nginx Proxy Manager and exports it to InfluxDB to be used in a Grafana Dashboard.
 
