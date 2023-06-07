@@ -1,0 +1,16 @@
+# NginxProxyManager Grafana Statistics.
+## Welcome to the npmGrafStats wiki!
+
+This project analyzes the logs of the Nginx Proxy Manager and exports it to InfluxDB to be used in a Grafana Dashboard.
+
+### Installation
+1. Requirements
+2. npmGrafStats
+
+Installation of 
+* InfluxDBv2
+* Grafana
+* GeoIPupdate
+* Nginx Proxy Manager
+
+A complete installation is available in the docker-compose.yml file (inclusive Portainer)
