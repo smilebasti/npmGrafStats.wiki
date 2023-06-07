@@ -4,6 +4,8 @@ A complete installation example is available with the [docker-compose.yml](https
 
 This instruction presumes that your working directory is `/home/docker`
 
+Supported architectures: amd64
+
 ## pre setup
 See the [requirements page](https://github.com/smilebasti/npmGrafStats/wiki/Requirements) for what you will need!
 1. create an influx Organisation called npmgrafstats
