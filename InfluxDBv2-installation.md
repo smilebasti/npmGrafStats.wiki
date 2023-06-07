@@ -24,3 +24,5 @@ services:
     ports:
       - '8086:8086'
 ```
+
+For original installation instructions see: [https://hub.docker.com/_/influxdb/](https://hub.docker.com/_/influxdb/)
