@@ -8,4 +8,4 @@ following Software is needed to use npmGrafStats
 
 ### Start npmGrafStats installation
 
-For a complete installation see docker-compose.yml file.
+For a complete installation see [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
