@@ -24,5 +24,3 @@ services:
     ports:
       - '8086:8086'
 ```
-
-If you get an error regarding the volume chmod influxdbv2.
