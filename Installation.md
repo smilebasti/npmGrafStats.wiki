@@ -1,11 +1,11 @@
 This guides you through the installation of npmGrafStats.
 
-See the [requirements page](https://github.com/smilebasti/npmGrafStats/wiki/Requirements) for what you will need!
 A complete installation is available with the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
 
 This instruction presumes that your working directory is /home/docker
 
 ## pre setup
+See the [requirements page](https://github.com/smilebasti/npmGrafStats/wiki/Requirements) for what you will need!
 1. create an influx Organisation called npmgrafstats
 2. Create a Bucket called npmgrafstats and a API-Token for npmgrafstats with write access to the bucket
 3. Get your GeoLite2-City.mmdb from the geoliteupdate container or download it from maxmind manually to the /home/docker/geolite directory
