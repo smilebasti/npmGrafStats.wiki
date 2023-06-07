@@ -12,4 +12,4 @@ Installation of
 * GeoIPupdate
 * Nginx Proxy Manager
 
-A complete installation is available in the docker-compose.yml file (inclusive Portainer)
+A complete installation is available in the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file (inclusive Portainer)
