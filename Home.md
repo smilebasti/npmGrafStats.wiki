@@ -12,4 +12,4 @@ Installation of
 * [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) from Maxmind.com
 * Nginx Proxy Manager
 
-A complete installation is available in the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file (inclusive Portainer)
+A complete installation example is available in the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file (inclusive Portainer)
