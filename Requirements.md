@@ -6,6 +6,6 @@ following Software is needed to use npmGrafStats
 * Grafana
 * GeoLite2-city db from MaxMind
 
-### Start npmGrafStats installation
+### Start [npmGrafStats installation](https://github.com/smilebasti/npmGrafStats/wiki/Installation)
 
 For a complete installation see [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
