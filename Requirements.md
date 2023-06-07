@@ -1,5 +1,5 @@
 ## Installation Requirements
-following Software is needed to use npmGrafStats
+Following Software is needed to use npmGrafStats
 * Nginx Proxy Manager 
 * Docker (for better management docker compose)
 * InfluxDBv2 (if you are using v1 check Branch [Influx-v1](https://github.com/smilebasti/npmGrafStats/tree/influx-v1). NOT maintained! only basics!)
