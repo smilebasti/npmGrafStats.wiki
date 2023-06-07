@@ -4,7 +4,7 @@ Following Software is needed to use npmGrafStats
 * Docker (for better management docker compose)
 * [InfluxDBv2](https://github.com/smilebasti/npmGrafStats/wiki/InfluxDBv2-installation) (if you are using v1 check Branch [Influx-v1](https://github.com/smilebasti/npmGrafStats/tree/influx-v1). NOT maintained! only basics!)
 * Grafana
-* [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) from MaxMind
+* [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoIPupdate-installation) from MaxMind
 
 ### Start [npmGrafStats installation](https://github.com/smilebasti/npmGrafStats/wiki/Installation)
 
