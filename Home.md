@@ -2,7 +2,7 @@
 
 This project analyzes the logs of the Nginx Proxy Manager and exports it to InfluxDB to be used in a Grafana Dashboard.
 
-### Installation
+## Installation
 1. [Requirements](https://github.com/smilebasti/npmGrafStats/wiki/Requirements)
 2. [npmGrafStats](https://github.com/smilebasti/npmGrafStats/wiki/Installation)
 
@@ -13,3 +13,8 @@ Installation of
 * Nginx Proxy Manager
 
 A complete installation example is available in the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file (including NPM, npmGrafStats, InfluxDB, Grafana, GeoIPupdate and Portainer)
+
+## Update
+For instructions see [update instructions](https://github.com/smilebasti/npmGrafStats/wiki/Update-Instructions).
+
+See [changelog.md](https://github.com/smilebasti/npmGrafStats/blob/main/changelog.md) for changes made.
