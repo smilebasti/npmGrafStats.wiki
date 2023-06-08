@@ -53,7 +53,6 @@ services:
 8. Run the docker container command or start the docker-compose with adjusted settings
 
 ## Grafana
-9. Add InfluxDB Bucket npmgrafstats as data source into grafana
-10. Download the dashboard file (NPM Map Dashboard v2.1.1.json) or import it with the ID: **18826** and set the previously added data source
+See [Grafana Installation](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation) on how to set up the Data source and the Dashboard to display the gathered logs.
 
 A complete installation example is available with the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
