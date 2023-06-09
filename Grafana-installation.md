@@ -24,7 +24,7 @@ Set the follwing:
 * disable basic auth
 * set organization and bucket to `npmgrafstats` (the bucket name is hard-coded into the Dashboard see [#14](https://github.com/smilebasti/npmGrafStats/issues/14))
 * set token to a read API token created in InfluxDB
-2. Import or upload a Dashboard. You can from Grafana using the ID `18826`. You can also upload it manually using the `NPM Map Dashboard.json` file. Select the beforehand created data source to be used.
+2. Import or upload a Dashboard. You can do so from Grafana using the ID `18826`. But you can also upload it manually using the `NPM Map Dashboard.json` file. Select the beforehand created data source to be used.
 
 
 For original installation instructions see: [https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/](https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/)
