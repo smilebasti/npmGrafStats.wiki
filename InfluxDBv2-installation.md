@@ -24,5 +24,11 @@ services:
     ports:
       - '8086:8086'
 ```
+## Get Token
+You will need two Tokens to write and read Data:
+1. a write token for the bucket npmgrafstats to set in the enviroment variable for [npmGrafStats](https://github.com/smilebasti/npmGrafStats/wiki/Installation) container
+2 a read token to display the Data in [Grafana](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation) as datasource
+
+The token must be created manually via the gui. Select Datasources and then Token.
 
 For original installation instructions see: [https://hub.docker.com/_/influxdb/](https://hub.docker.com/_/influxdb/)
