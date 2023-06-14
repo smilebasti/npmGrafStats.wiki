@@ -5,6 +5,7 @@ This project analyzes the logs of the Nginx Proxy Manager and exports it to Infl
 ## Installation
 1. [Requirements](https://github.com/smilebasti/npmGrafStats/wiki/Requirements)
 2. [npmGrafStats](https://github.com/smilebasti/npmGrafStats/wiki/Installation)
+3. Set up the [Grafana Dashboard](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation)
 
 Installation of 
 * [InfluxDBv2](https://github.com/smilebasti/npmGrafStats/wiki/InfluxDBv2-installation)
