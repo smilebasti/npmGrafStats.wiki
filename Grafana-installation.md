@@ -1,4 +1,4 @@
-Grafana is not required but it displays the data that got gathered and stored in InfluxDB.
+Grafana is not required but it displays the nice dashboard with the data gathered and stored in InfluxDB.
 
 A complete installation example is available with the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file. 
 # Installing Grafana
@@ -16,15 +16,17 @@ services:
 ```
 # Set up Grafana for npmGrafStats
 ## Create a new Data source
-1. In settings create a new data source to connect to InfluxDB.
+In settings create a new data source to connect to InfluxDB.
 Set the follwing: 
 * a name (you can choose)
 * select Flux as query language
 * set url to your influxdb ip and port (don't forget http(s):// )
 * disable basic auth
-* set organization and bucket to `npmgrafstats` (the bucket name is hard-coded into the Dashboard see [#14](https://github.com/smilebasti/npmGrafStats/issues/14))
-* set token to a read API token created in InfluxDB
-2. Import or upload a Dashboard. You can do so from Grafana using the ID `18826`. But you can also upload it manually using the `NPM Map Dashboard.json` file. Select the beforehand created data source to be used.
+* set organization and default-bucket (to `npmgrafstats` or to what you created in InfluxDB) (the bucket name is not hard-coded into the Dashboard anymore starting v2.3. see [#14](https://github.com/smilebasti/npmGrafStats/issues/14))
+* set token to a read API token created in InfluxDB GUI
+## Set up the Dashboard
+Import or upload a Dashboard. You can do so from Grafana using the ID `18826`. But you can also upload it manually using the `NPM Map Dashboard v2.*.json` file. Select the beforehand created data source to be used.
 
+Now you should see the Dashboard 🎉 It‘s sorted in rows with much more Information than needed. You open or hide these rows or delete them if not needed. And the last think: enjoy 😉 
 
-For original installation instructions see: [https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/](https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/)
+For original installation instructions of Grafana see: [https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/](https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/)
