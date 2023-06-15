@@ -34,7 +34,6 @@ services:
   npmgraf:
     image: smilebasti/npmgrafstats
     environment:
-      - HOME_IPS=<replace with external IP>
       - INFLUX_HOST=<replace>:8086  # use host IP
       - INFLUX_BUCKET=npmgrafstats
       - INFLUX_ORG=npmgrafstats
@@ -49,9 +48,8 @@ services:
 ```
 
 ## Set your credentials, variables and directories
-4. Set HOME_IPS to your External/Public IP
-5. Set REDIRECTION_LOGS to TRUE for Reverse-Proxy and Redirection logs, to ONLY for only Redirection logs and FALSE for only Reverse-Proxy logs
-6. optional: set INTERNAL_LOGS and MONITORING_LOGS to TRUE if wanted. IMPORTANT read below!
+4. Set REDIRECTION_LOGS to TRUE for Reverse-Proxy and Redirection logs, to ONLY for only Redirection logs and FALSE for only Reverse-Proxy logs
+5. optional: set INTERNAL_LOGS and MONITORING_LOGS to TRUE if wanted. IMPORTANT read below!
 6. create the monitoringips.txt file and fill it with the IP's of Uptimerobot, Hetrixtools or similar services. (1 IP per row)(This is optional but is recommended if you monitor your domains via http(s) with external services).
 7. set your credentials for InfluxDB
 8. Run the docker container command or start the docker-compose with adjusted settings
