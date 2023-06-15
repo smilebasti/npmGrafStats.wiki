@@ -22,7 +22,8 @@ docker run --name npmgraf -it -d
 -e INFLUX_BUCKET=npmgrafstats \
 -e INFLUX_ORG=npmgrafstats \
 -e INFLUX_TOKEN=<replace> \
--e HOME_IPS=<replace with external IP> \
+-e INTERNAL_LOGS=<set> \ # set to TRUE or FALSE # IMPORTANT see below for more info about this feature
+-e MONITORING_LOGS=<set> \ # set to TRUE or FALSE # IMPORTANT see below for more info about this feature
 -e REDIRECTION_LOGS=<set> # set to TRUE or FALSE or ONLY
 smilebasti/npmgrafstats
 ```
@@ -39,6 +40,8 @@ services:
       - INFLUX_ORG=npmgrafstats
       - INFLUX_TOKEN=<replace>
       - REDIRECTION_LOGS=<set> # set to TRUE or FALSE or ONLY
+      - INTERNAL_LOGS=<set> # set to TRUE or FALSE or ONLY # IMPORTANT see below for more info about this feature
+      - MONITORING_LOGS=<set> # set to TRUE or FALSE or ONLY # IMPORTANT see below for more info about this feature
     volumes:
       - /home/docker/nginx-proxy-manager/data/logs:/logs
       - /home/docker/geolite:/geolite
