@@ -12,6 +12,8 @@ See the [requirements page](https://github.com/smilebasti/npmGrafStats/wiki/Requ
 2. Create a Bucket called npmgrafstats and a API-Token for npmgrafstats with write access to the bucket
 3. Get your GeoLite2-City.mmdb from the [geoliteupdate container](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) or download it from maxmind manually to the /home/docker/geolite directory
 
+Supported architectures: `amd64`, `arm/v7` and `arm64`. See Docker Hub [Tags](https://hub.docker.com/r/smilebasti/npmgrafstats/tags)
+
 ## Docker container command
 ```
 docker run --name npmgraf -it -d
