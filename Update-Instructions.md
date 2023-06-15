@@ -10,7 +10,8 @@ docker-compose up -d
 ```
 ### Grafana dashboard update
 See the [release notes](https://github.com/smilebasti/npmGrafStats/releases) if the dashboard got updated.
-If yes, then delete the old one and import the new one from the repository or use the Grafana ID `18826`
+
+If yes, then delete the old one and import the new one from the repository or use the Grafana ID `18826` and use the same data source as before.
 
 ## Breaking changes
 ### v2.3.0+
