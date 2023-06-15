@@ -48,9 +48,12 @@ services:
 ## Set your credentials, variables and directories
 4. Set HOME_IPS to your External/Public IP
 5. Set REDIRECTION_LOGS to TRUE for Reverse-Proxy and Redirection logs, to ONLY for only Redirection logs and FALSE for only Reverse-Proxy logs
+6. optional: set INTERNAL_LOGS and MONITORING_LOGS to TRUE if wanted. IMPORTANT read below!
 6. create the monitoringips.txt file and fill it with the IP's of Uptimerobot, Hetrixtools or similar services. (1 IP per row)(This is optional but is recommended if you monitor your domains via http(s) with external services).
 7. set your credentials for InfluxDB
 8. Run the docker container command or start the docker-compose with adjusted settings
+### Important INTERNAL_LOGS and MONITORING_LOGS
+If you add the INTERNAL_LOGS and MONITORING_LOGS you will gather much more logs! In my testing environment it worked with only a few domains and services monitoring these. In production, I can't recommend using it because the process was too slow to keep up with new logs (45 Domains and all of them being monitored). You can test it and see if these show up in Grafana in 1 minute of being logged.
 
 ## Grafana
 See [Grafana Installation](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation) on how to set up the Data source and the Dashboard to display the gathered logs.
