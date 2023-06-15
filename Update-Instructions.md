@@ -16,7 +16,7 @@ If yes, then delete the old one and import the new one from the repository or us
 ## Breaking changes
 ### v2.3.0+
 * InfluxDB now saves Latitude and Longitude as latitude and longitude. This will ease future dashboard development. You won't be able to see old data points on the map in the new Dashboard and the other way round. (if you want to see the old data in the world map duplicate the query in the map panel in Grafana and set one of them to Latitude and Longitude
-*The Data source InfluxDB in Grafana now needs a default bucket (set to npmgrafstats to continue) This adds more possibilities in the future in InfluxDB #14
+* The Data source InfluxDB in Grafana now needs a default bucket (set to npmgrafstats to continue) This adds more possibilities in the future in InfluxDB #14
 ### v2.1.1+
 * added environment variable to enable redirection logs (TRUE for Redirection and Proxy Logs, ONLY for Redirection Logs only and FALSE for only Proxy Logs.
 * moved GeoLite2-City.mmdb location into the ./geolite/ directory
