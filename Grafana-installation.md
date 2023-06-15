@@ -22,7 +22,7 @@ Set the follwing:
 * select Flux as query language
 * set url to your influxdb ip and port (don't forget http(s):// )
 * disable basic auth
-* set organization and default-bucket (to `npmgrafstats` or to what you created in InfluxDB) (the bucket name is not hard-coded into the Dashboard anymore starting v2.3. see [#14](https://github.com/smilebasti/npmGrafStats/issues/14))
+* set organization and default-bucket (to `npmgrafstats` or to what you created in InfluxDB) (the organization and bucket name is not hard-coded into the Dashboard anymore starting v2.3. see [#14](https://github.com/smilebasti/npmGrafStats/issues/14))
 * set token to a read API token created in InfluxDB GUI
 ## Set up the Dashboard
 Import or upload a Dashboard. You can do so from Grafana using the ID `18826`. But you can also upload it manually using the `NPM Map Dashboard v2.*.json` file. Select the beforehand created data source to be used.
