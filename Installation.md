@@ -27,14 +27,14 @@ docker run --name npmgraf -it -d
 -e INTERNAL_LOGS=<set> \ # set to TRUE or FALSE # IMPORTANT see below for more info about this feature
 -e MONITORING_LOGS=<set> \ # set to TRUE or FALSE # IMPORTANT see below for more info about this feature
 -e REDIRECTION_LOGS=<set> # set to TRUE or FALSE or ONLY
-smilebasti/npmgrafstats
+smilebasti/npmgrafstats # set tag to 'latest-arm' for arm/v7 and arm64 image
 ```
 ## Docker-Compose
 ```
 version: '3'
 services:
   npmgraf:
-    image: smilebasti/npmgrafstats
+    image: smilebasti/npmgrafstats # set tag to 'latest-arm' for arm/v7 and arm64 image
     environment:
       - INFLUX_HOST=<replace>:8086  # use host IP
       - INFLUX_BUCKET=npmgrafstats
