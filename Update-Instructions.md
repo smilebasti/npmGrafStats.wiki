@@ -3,9 +3,10 @@ The following is sectioned into the version changes.
 Breaking changes are also listed in the [release notes](https://github.com/smilebasti/npmGrafStats/releases). All changes in the [changelog.md](https://github.com/smilebasti/npmGrafStats/blob/main/changelog.md)
 
 ## General Update
+Use portainer and recreate the image using the option re-pull image.
 ### docker-compose
 ```
-docker pull smilebasti/npmgrafstats
+docker-compose pull smilebasti/npmgrafstats
 docker-compose up -d
 ```
 ### Grafana dashboard update
