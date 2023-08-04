@@ -4,15 +4,15 @@ A complete installation example is available with the [docker-compose.yml](https
 
 This instruction presumes that your working directory is `/home/docker`
 
-Supported architectures: amd64
-
 ## pre setup
 See the [requirements page](https://github.com/smilebasti/npmGrafStats/wiki/Requirements) for what you will need!
 1. create an influx Organisation called npmgrafstats
 2. Create a Bucket called npmgrafstats and a API-Token for npmgrafstats with write access to the bucket
 3. Get your GeoLite2-City.mmdb from the [geoliteupdate container](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) or download it from maxmind manually to the /home/docker/geolite directory
 
-Supported architectures: `amd64`, `arm/v7` and `arm64`. See Docker Hub [Tags](https://hub.docker.com/r/smilebasti/npmgrafstats/tags)
+Supported architectures: `amd64`, `arm/v7` and `arm64`. See Docker Hub [Tags](https://hub.docker.com/r/smilebasti/npmgrafstats/tags).
+
+Github Registry is now additionally available to Docker Registry by adding `ghcr.io/` in front of `smilebasti/npmgrafstats:latest`.
 
 ## Docker container command
 ```
