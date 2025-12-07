@@ -12,53 +12,36 @@ See the [requirements page](https://github.com/smilebasti/npmGrafStats/wiki/Requ
 
 Supported architectures: `amd64`, `arm/v7` and `arm64`. See Docker Hub [Tags](https://hub.docker.com/r/smilebasti/npmgrafstats/tags).
 
-Github Registry is now additionally available to Docker Registry by adding `ghcr.io/` in front of `smilebasti/npmgrafstats:latest`.
+Github Registry is now additionally available to Docker Registry by using `ghcr.io/smilebasti/npmgrafstats:latest`.
 
 ## Docker container command
 ```
 docker run --name npmgraf -it -d
 -v /home/docker/nginx-proxy-manager/data/logs:/logs \
 -v /home/docker/geolite:/geolite \
--v /home/docker/monitoringips.txt:/monitoringips.txt \ # optional only mount if preexists and a wanted feature
+-v /home/docker/npmgraf_data:/data \ 
 -e INFLUX_HOST=<replace>:8086 \  # use host IP
 -e INFLUX_BUCKET=npmgrafstats \
 -e INFLUX_ORG=npmgrafstats \
--e INFLUX_TOKEN=<replace> \
+-e INFLUX_TOKEN=<replace> \ # REQUIRED: insert or add to ./npmgraf_data/influxdb-token.txt after manual Influxdb bucket token creation
+# -e ABUSEIP_KEY=<YOUR_ABUSEIPDB_API_KEY_HERE> # optional: insert or add to ./npmgraf_data/abuseipdb-key.txt
 -e INTERNAL_LOGS=<set> \ # set to TRUE or FALSE # IMPORTANT see below for more info about this feature
 -e MONITORING_LOGS=<set> \ # set to TRUE or FALSE # IMPORTANT see below for more info about this feature
 -e REDIRECTION_LOGS=<set> # set to TRUE or FALSE or ONLY
 smilebasti/npmgrafstats
 ```
 ## Docker-Compose
-```
-version: '3'
-services:
-  npmgraf:
-    image: smilebasti/npmgrafstats
-    environment:
-      - INFLUX_HOST=<replace>:8086  # use host IP
-      - INFLUX_BUCKET=npmgrafstats
-      - INFLUX_ORG=npmgrafstats
-      - INFLUX_TOKEN=<replace>
-      - REDIRECTION_LOGS=<set> # set to TRUE or FALSE or ONLY
-      - INTERNAL_LOGS=<set> # set to TRUE or FALSE or ONLY # IMPORTANT see below for more info about this feature
-      - MONITORING_LOGS=<set> # set to TRUE or FALSE or ONLY # IMPORTANT see below for more info about this feature
-    volumes:
-      - /home/docker/nginx-proxy-manager/data/logs:/logs
-      - /home/docker/geolite:/geolite
-      - /home/docker/monitoringips.txt:/monitoringips.txt # optional only mount if preexists and a wanted feature
-```
+A complete installation example is available with the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
 
 ## Set your credentials, variables and directories
 4. Set REDIRECTION_LOGS to TRUE for Reverse-Proxy and Redirection logs, to ONLY for only Redirection logs and FALSE for only Reverse-Proxy logs
 5. optional: set INTERNAL_LOGS and MONITORING_LOGS to TRUE if wanted. IMPORTANT read below!
-6. create the monitoringips.txt file and fill it with the IP's of Uptimerobot, Hetrixtools or similar services. (1 IP per row)(This is optional but is recommended if you monitor your domains via http(s) with external services).
-7. set your credentials for InfluxDB
-8. Run the docker container command or start the docker-compose with adjusted settings
+6. create the monitoringips.txt file in the mounted npmgraf_data directory and fill it with the IP's of Uptimerobot, Hetrixtools or similar services. (1 IP per row)(This is optional but is recommended if you monitor your domains via http(s) with external services and ips that should be excluded).
+7. set your credentials for InfluxDB or add to ./npmgraf_data/influxdb-token.txt
+8. optional: set the ABUSEIP_KEY or add to ./npmgraf_data/abuseipdb-key.txt. This adds a Abuse score for each IP from [abuseipdb.com](https://www.abuseipdb.com/)
+8. Run the docker command or start the docker-compose with the adjusted settings
 ### Important INTERNAL_LOGS and MONITORING_LOGS
 This is optional!. If you add the INTERNAL_LOGS and MONITORING_LOGS you will gather much more logs! In my testing environment it worked with only a few domains and services monitoring these. In production, I can't recommend using it because the process was too slow to keep up with new logs (45 Domains and all of them being monitored). You can test it and see if these show up in Grafana in 1 minute of being logged.
 
 ## Grafana
 See [Grafana Installation](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation) on how to set up the Data source and the Dashboard to display the gathered logs.
-
-A complete installation example is available with the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file.
