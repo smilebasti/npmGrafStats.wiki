@@ -10,7 +10,7 @@ This Project also supports the NPM fork npmPlus. The following instructions are 
 2. Install [npmGrafStats](https://github.com/smilebasti/npmGrafStats/wiki/Installation)
 3. Set up the [Grafana Dashboard](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation)
 
-Installation of 
+### Installation of 
 * [InfluxDBv2](https://github.com/smilebasti/npmGrafStats/wiki/InfluxDBv2-installation)
 * [Grafana](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation)
 * [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) from Maxmind.com
