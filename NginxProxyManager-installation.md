@@ -4,7 +4,6 @@ A complete installation example is available with the [docker-compose.yml](https
 
 ## Docker Compose
 ```
-version: '3.8'
 services:
   npm:
     image: 'jc21/nginx-proxy-manager:latest'
