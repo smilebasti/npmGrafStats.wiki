@@ -7,7 +7,6 @@ If you have to use InfluxDBv1 check the Branch: [Influx-v1](https://github.com/s
 ## Docker Compose
 This will set up the admin user and the required organization _npmgrafstats_ and the first bucket to store the data also named and required _npmgrafstats_.
 ```
-version: '3.8'
 services:  
   influxdb:
     image: influxdb:2.7-alpine
