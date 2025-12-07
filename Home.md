@@ -13,7 +13,7 @@ This Project also supports the NPM fork npmPlus. The following instructions are 
 ### Installation of 
 * [InfluxDBv2](https://github.com/smilebasti/npmGrafStats/wiki/InfluxDBv2-installation)
 * [Grafana](https://github.com/smilebasti/npmGrafStats/wiki/Grafana-installation)
-* [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoLite-update-installation) from Maxmind.com
+* [GeoLite2-City.mmdb](https://github.com/smilebasti/npmGrafStats/wiki/GeoIPupdate-installation) from Maxmind.com
 * [Nginx Proxy Manager](https://github.com/smilebasti/npmGrafStats/wiki/NginxProxyManager-installation)
 
 A complete installation example is available in the [docker-compose.yml](https://github.com/smilebasti/npmGrafStats/blob/main/docker-compose.yml) file (including NPM, npmGrafStats, InfluxDB, Grafana, GeoIPupdate and Portainer).
